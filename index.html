@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portal web educativo sobre música moderna y clásica">
+  <title>Mas Dificil que tu Ex | Verificador de Contraseñas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">
+      <img aria-controls="" src="dfb51544-eba5-422e-bbe4-8c4153c55ce8.jfif" alt="Logo mas Dificil Que tu ex">
+      Mas Dificil Que tu Ex
+    </div>
+
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+    <ul class="menu" id="menu">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#contenido">Contenido</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="inicio">
+  <div class="hero-content">
+    <h1>Bienvenido a mas dificil que tu ex</h1>
+    <p>Descubre que tan segura es tu contraseña</p>
+  </div>
+</section>
+
+<section id="nosotros">
+  <h2>Nosotros</h2>
+  <p style="text-align:center; font-size:18px; line-height:1.8;">
+    nosotros somos un gropo de estudiantes del Politécnico Antonio Figariz Báez del curzo 4toB de informatica y 
+    creamos mas dificil que tu ex con el objetivo de ayudarlos a crear una contraseña segura
+
+  </p>
+</section>
+
+<section id="contenido">
+  <h2>Contenido Principal</h2>
+
+  <div class="cards">
+
+    <article class="card">
+      <img src="WhatsApp Image 2026-05-17 at 1.48.06 PM.jpeg" alt="Numeros">
+      <div class="card-content">
+        <h3>Numero</h3>
+        <p>La contrasena debe ter al menos 1 numero y que los numeros
+            no sean secuenciales
+        </p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="simbolo.jpg" alt="Simbolos">
+      <div class="card-content">
+        <h3>Simbolos</h3>
+        <p>La contraseña debe contar con almenos 1 simbolo</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="nombres.jpg" alt="Nombres">
+      <div class="card-content">
+        <h3>Nombres</h3>
+        <p>No es muy recomendable poner nombres como tu contraseña
+            ya que es muy facil de desifrar.</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="digitos.jpg" alt="Digitos">
+      <div class="card-content">
+        <h3>Digitos</h3>
+        <p>la contraseña deve contar como minimo con 12 Digitos
+            ya sean numeros, simbolos y letras.</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section id="galeria">
+  <h2>Galería Multimedia</h2>
+
+  <div class="gallery">
+    <img src="1.webp"">
+    <img src="2.webp" alt="">
+    <img src="3.webp" alt="">
+    <img src="4.webp" alt="">
+    <img src="5.webp" alt="">
+    <img src="6.webp" alt="">
+    <img src="7.webp" alt="">
+    <img src="8.png" alt="">
+    <img src="9.jpg" alt="">
+    <img src="10.webp" alt="">
+  </div>
+
+  <h2 style="margin-top:50px;">Video Explicativo</h2>
+
+  <video controls>
+    <source src="Tutorial_ cómo hacer una contraseña fuerte en tan solo un minuto_.mp4" type="video/mp4">
+  </video>
+
+  <h2 style="margin-top:50px;">Audio</h2>
+
+<audio controls src="Cambia tu contraseña YA! cómo crear una contraseña segura y evitar hackeos en 2025 #ciberseguridad.mp3"></audio>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+
+  <form id="contactForm">
+    <input type="text" id="nombre" placeholder="Nombre" required>
+    <input type="email" id="correo" placeholder="Correo electrónico" required>
+    <textarea id="mensaje" rows="5" placeholder="Escribe tu mensaje" required></textarea>
+
+    <button type="submit">Enviar Mensaje</button>
+  </form>
+</section>
+
+</main>
+<a href="index.html">IR A LA PAGINA</a>
+
+<footer>
+  <p>© 2026 Mas Didicil que tu Ex | Portales Web</p>
+</footer>
+
+<div class="btn-top" id="btnTop" onclick="scrollTopPage()">↑</div>
+
+<script>
+  function toggleMenu() {
+    document.getElementById('menu').classList.toggle('active');
+  }
+
+  window.onscroll = function() {
+    let btn = document.getElementById('btnTop');
+
+    if(document.documentElement.scrollTop > 300){
+      btn.style.display = 'block';
+    } else {
+      btn.style.display = 'none';
+    }
+  }
+
+  function scrollTopPage(){
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  }
+
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+
+    let nombre = document.getElementById('nombre').value;
+    let correo = document.getElementById('correo').value;
+    let mensaje = document.getElementById('mensaje').value;
+
+    if(nombre === '' || correo === '' || mensaje === ''){
+      alert('Completa todos los campos');
+    } else {
+      alert('Formulario enviado correctamente');
+      this.reset();
+    }
+  });
+</script>
+
+</body>
+</html>
